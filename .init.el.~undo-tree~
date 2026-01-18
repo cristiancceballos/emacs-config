@@ -1,0 +1,23 @@
+(undo-tree-save-format-version . 1)
+"7f956149616f170f3192340468cad0f4ae059cf0"
+[nil nil nil nil (26989 27659 567838 0) 0 nil]
+([nil nil ((1 . 4) (t . -1)) nil (26989 27659 567838 0) 0 nil])
+([nil nil ((#(";" 0 1 (face font-lock-comment-delimiter-face fontified t)) . -1) (undo-tree-id9 . -1) (#(";" 0 1 (face font-lock-comment-delimiter-face fontified t)) . -2) (undo-tree-id10 . -1) (#(" " 0 1 (face font-lock-comment-delimiter-face fontified t)) . -3) (undo-tree-id11 . -1) 4) nil (26989 27659 567837 0) 0 nil])
+([nil nil ((1 . 4)) nil (26989 27659 567835 0) 0 nil])
+([nil nil ((#("/" 0 1 (fontified t)) . -1) (undo-tree-id6 . -1) (#("/" 0 1 (fontified t)) . -2) (undo-tree-id7 . -1) (#(" " 0 1 (fontified t)) . -3) (undo-tree-id8 . -1) 4) nil (26989 27659 567834 0) 0 nil])
+([nil nil ((1 . 8)) nil (26989 27659 567825 0) 0 nil])
+([nil nil ((#(" " 0 1 (face font-lock-comment-face fontified t)) . -7) (undo-tree-id5 . -1) 8) nil (26989 27659 567825 0) 0 nil])
+([nil nil ((7 . 9)) nil (26989 27659 567824 0) 0 nil])
+([nil nil ((9 . 21)) nil (26989 27659 567824 0) 0 nil])
+([nil nil ((21 . 22)) nil (26989 27659 567823 0) 0 nil])
+([nil nil ((22 . 24)) nil (26989 27659 567823 0) 0 nil])
+([nil nil ((23 . 37)) nil (26989 27659 567822 0) 0 nil])
+([nil nil ((37 . 43)) nil (26989 27659 567822 0) 0 nil])
+([nil nil ((#(" " 0 1 (fontified t)) . -42) (undo-tree-id4 . -1) 43) nil (26989 27659 567821 0) 0 nil])
+([nil nil ((42 . 45)) nil (26989 27659 567821 0) 0 nil])
+([nil nil ((#("n" 0 1 (fontified t)) . -42) (undo-tree-id1 . -1) (#("u" 0 1 (fontified t)) . -43) (undo-tree-id2 . -1) (#("m" 0 1 (fontified t)) . -44) (undo-tree-id3 . -1) 45) nil (26989 27659 567820 0) 0 nil])
+([nil nil ((42 . 57)) nil (26989 27659 567817 0) 0 nil])
+([nil nil ((#("-" 0 1 (fontified t)) . -55) (undo-tree-id0 . -1) 56) nil (26989 27659 567816 0) 0 nil])
+([nil nil ((55 . 56)) nil (26989 27659 567809 0) 0 nil])
+([nil current ((58 . 59)) nil (26989 27659 567806 0) 0 nil])
+nil
